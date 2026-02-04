@@ -1,0 +1,23 @@
+<resources>
+    <style name="Base.Theme.ElectricityBillApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/theme_green</item>
+
+        <item name="android:statusBarColor">@color/main_bg</item>
+
+        <item name="android:colorBackground">@color/main_bg</item>
+
+        <item name="android:textColor">@color/main_text</item>
+
+    </style>
+
+    <style name="Theme.ElectricityBillApp" parent="Base.Theme.ElectricityBillApp" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/main_bg</item>
+
+        <item name="windowSplashScreenAnimatedIcon">@drawable/electricty_app_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ElectricityBillApp</item>
+    </style>
+
+</resources>
